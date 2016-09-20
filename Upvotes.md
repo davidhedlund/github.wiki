@@ -1,6 +1,3 @@
-* [My upvoting issues · Issue #1 · davidhedlund/github](https://github.com/davidhedlund/github/issues/1)
-* [View list of issues I'm subscribed to, on the website · Issue #283 · isaacs/github](https://github.com/isaacs/github/issues/283)
-
 * https://github.com/AChep/AcDisplay/issues/141
 * https://github.com/AChep/AcDisplay/issues/142
 * https://github.com/chatziko/location-guard/issues/19
