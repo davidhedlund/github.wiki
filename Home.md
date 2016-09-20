@@ -1,1 +1,1 @@
-* [[Upvotes]]
+#REDIRECT [[Upvotes]]
