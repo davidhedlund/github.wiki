@@ -4,7 +4,9 @@ Meanwhile [View list of issues I'm subscribed to, on the website](https://github
 Steps
 * Add a [**New repository**](https://github.com/new) with **Repository name** _github_.
 * Click on Wiki.
-* Add the issue URL's (and optionally title) you want to follow to _My upvoting issues_ like seen below.
+* Create a New Page.
+* Add Title: Upvotes
+* Add the issue URL's (and optionally title) like I've done on this page.
 
 # My upvoting issues
 * [My upvoting issues · Issue #1 · davidhedlund/github](https://github.com/davidhedlund/github/issues/1)
