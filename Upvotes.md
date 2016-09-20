@@ -1,5 +1,5 @@
 # Background
-Meanwhile '''[[https://github.com/isaacs/github/issues/283|View list of issues I'm subscribed to, on the website]]''' have not been implemented I'll be using the Wiki as a ticket system. It is not possible to delete issues, It neither possible to delete referenced issues in them, they are permanent, so that was not an option.
+Meanwhile [View list of issues I'm subscribed to, on the website](https://github.com/isaacs/github/issues/283) have not been implemented I'll be using the Wiki as a ticket system. It is not possible to delete issues, It neither possible to delete referenced issues in them, they are permanent, so that was not an option.
 
 Steps
 * Add a [**New repository**](https://github.com/new) with **Repository name** _github_.
