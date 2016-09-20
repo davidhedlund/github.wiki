@@ -1,13 +1,3 @@
-# Background
-Meanwhile [View list of issues I'm subscribed to, on the website](https://github.com/isaacs/github/issues/283) have not been implemented I'll be using the Wiki as a ticket system. It is not possible to delete issues, It neither possible to delete referenced issues in them, they are permanent, so that was not an option.
-
-Steps
-* Add a [**New repository**](https://github.com/new) with **Repository name** _github_.
-* Click on Wiki.
-* Create a New Page.
-* Add Title: Upvotes
-* Add the issue URL's (and optionally title) like I've done on this page.
-
 # My upvoting issues
 * [My upvoting issues · Issue #1 · davidhedlund/github](https://github.com/davidhedlund/github/issues/1)
 * [View list of issues I'm subscribed to, on the website · Issue #283 · isaacs/github](https://github.com/isaacs/github/issues/283)
@@ -90,3 +80,13 @@ Steps
 * https://github.com/search?utf8=%E2%9C%93&q=author%3Aflyingzebras+is%3Aissue+is%3Aopen+&type=Issues&ref=searchresults
 * https://github.com/uBlockOrigin/
 * https://github.com/uBlockOrigin/uAssets/tree/master/filters
+
+# Page setup
+* Add a [**New repository**](https://github.com/new) with **Repository name** _github_.
+* Click on Wiki.
+* Create a New Page.
+* Add Title: Upvotes
+* Add the issue URL's (and optionally title) like I've done on this page.
+
+# Background
+Meanwhile [View list of issues I'm subscribed to, on the website](https://github.com/isaacs/github/issues/283) have not been implemented I'll be using the Wiki as a ticket system. It is not possible to delete issues, It neither possible to delete referenced issues in them, they are permanent, so that was not an option.
