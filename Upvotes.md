@@ -1,9 +1,9 @@
-# Setup
-[This](https://github.com/davidhedlund/github/wiki) is a DIY variant of [View list of issues I'm subscribed to, on the website](https://github.com/isaacs/github/issues/283) from davidhedlund. The downside is that issues don't remove their referenced issues once they have been added, the upvoting issue page must be used to list _current_ upvotes.
+# Background
+Meanwhile '''[[https://github.com/isaacs/github/issues/283|View list of issues I'm subscribed to, on the website]]''' have not been implemented I'll be using the Wiki as a ticket system. It is not possible to delete issues, It neither possible to delete referenced issues in them, they are permanent, so that was not an option.
 
 Steps
 * Add a [**New repository**](https://github.com/new) with **Repository name** _github_.
-* Start a **New issue** with **Title** _My upvoting issues_.
+* Click on Wiki.
 * Add the issue URL's (and optionally title) you want to follow to _My upvoting issues_ like seen below.
 
 # GitHub-notes
