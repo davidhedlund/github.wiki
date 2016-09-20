@@ -6,12 +6,9 @@ Steps
 * Click on Wiki.
 * Add the issue URL's (and optionally title) you want to follow to _My upvoting issues_ like seen below.
 
-# GitHub-notes
-Bookmarked issues - Until GitHub subscribed issues can be listed
-
 # My upvoting issues
-[My upvoting issues · Issue #1 · davidhedlund/github](https://github.com/davidhedlund/github/issues/1)
-[View list of issues I'm subscribed to, on the website · Issue #283 · isaacs/github](https://github.com/isaacs/github/issues/283)
+* [My upvoting issues · Issue #1 · davidhedlund/github](https://github.com/davidhedlund/github/issues/1)
+* [View list of issues I'm subscribed to, on the website · Issue #283 · isaacs/github](https://github.com/isaacs/github/issues/283)
 
 * https://github.com/AChep/AcDisplay/issues/141
 * https://github.com/AChep/AcDisplay/issues/142
