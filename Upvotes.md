@@ -22,7 +22,6 @@ I recommend adding these values to [InFormEnter](https://addons.mozilla.org/en-U
 
 # Other
 
-* https://github.com/chatziko/location-guard/issues/19
 * https://github.com/chatziko/location-guard/issues/20
 * https://github.com/ChrisAntaki/disable-webrtc-firefox/issues/9
 * https://github.com/dillbyrne/random-agent-spoofer/issues/317
