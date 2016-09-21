@@ -9,9 +9,6 @@ Issues described to RMS
 * https://github.com/Quicksaver/Puzzle-Toolbars/issues/89
 * https://github.com/JasonBarnabe/stylish/issues/280
 
-# Free software philosophy
-* https://github.com/gorhill/uBlock/issues/1474 - Issues described to RMS
-
 # Other
 
 * https://github.com/AChep/AcDisplay/issues/141
