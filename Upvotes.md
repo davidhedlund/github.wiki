@@ -30,6 +30,7 @@ Issues described to RMS
 * https://github.com/gorhill/uBlock/issues/1651
 * https://github.com/gorhill/uBlock/issues/1678
 * https://github.com/gorhill/uBlock/issues/1904
+* https://github.com/gorhill/uBlock/issues/2013
 * https://github.com/gorhill/uMatrix/issues/465
 * https://github.com/hawk-lord/direct-currency-converter-2/issues/21
 * https://github.com/hawk-lord/direct-currency-converter-2/issues/22
