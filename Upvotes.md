@@ -6,9 +6,10 @@ Meanwhile [View list of issues I'm subscribed to, on the website](https://github
 * [Search](https://github.com/search) this (replace yourname): **commenter:_yourname_ mylabel in:comments**
 
 Standard labels for repository owner ("mylabel:" added).
+
 * mylabel:bug
 * mylabel:duplicate
-* mylabel:enhancement
+* [mylabel:enhancement](https://github.com/search?utf8=%E2%9C%93&q=commenter%3Adavidhedlund+%22mylabel%3Aenhancement%22+in%3Acomments&type=Issues&ref=searchresults)
 * mylabel:help wanted
 * mylabel:invalid
 * mylabel:question
