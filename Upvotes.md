@@ -88,7 +88,9 @@ Issues described to RMS
 * https://github.com/ryanbr/fanboy-adblock/blob/master/firefox-regional/fanboy-adblocklist-swe.txt
 * https://github.com/ryanbr/fanboy-adblock/issues?utf8=%E2%9C%93&q=is%3Aissue%20is%3Aopen%20fanboy-adblocklist-swe.txt
 * https://github.com/search?utf8=%E2%9C%93&q=author%3Adavidhedlund+is%3Aissue+is%3Aopen+&type=Issues&ref=searchresults
+* https://github.com/search?utf8=%E2%9C%93&q=author%3Adavidhedlund+is%3Aissue+label%3Adeclined&type=Issues&ref=searchresults
 * https://github.com/search?utf8=%E2%9C%93&q=author%3Aflyingzebras+is%3Aissue+is%3Aopen+&type=Issues&ref=searchresults
+* https://github.com/search?utf8=%E2%9C%93&q=author%3Aflyingzebras+is%3Aissue+label%3Adeclined&type=Issues&ref=searchresults
 * https://github.com/uBlockOrigin/
 * https://github.com/uBlockOrigin/uAssets/tree/master/filters
 
