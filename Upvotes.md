@@ -1,3 +1,16 @@
+# Legal issues
+
+Self-assigned
+
+https://github.com/cryptocat/cryptocat/issues/197
+
+Issues described to RMS
+
+https://github.com/Quicksaver/Puzzle-Toolbars/issues/89
+https://github.com/JasonBarnabe/stylish/issues/280
+
+# Other
+
 * https://github.com/AChep/AcDisplay/issues/141
 * https://github.com/AChep/AcDisplay/issues/142
 * https://github.com/chatziko/location-guard/issues/19
