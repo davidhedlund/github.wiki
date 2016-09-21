@@ -21,7 +21,6 @@ Standard labels for repository owner.
 
 # Other
 
-* https://github.com/AChep/AcDisplay/issues/141
 * https://github.com/AChep/AcDisplay/issues/142
 * https://github.com/chatziko/location-guard/issues/19
 * https://github.com/chatziko/location-guard/issues/20
