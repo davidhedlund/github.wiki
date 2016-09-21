@@ -1,7 +1,7 @@
-* Add a smart search term to an issue, example: **label:upvote** and **label:license**
-* [Search](https://github.com/search) this (replace yourname): **commenter:_yourname_ "label:" in:comments**
+* Add a smart search term to an issue, example: **mylabel:upvote** and **mylabel:license**
+* [Search](https://github.com/search) this (replace yourname): **commenter:_yourname_ "mylabel" in:comments**
 
-Be patient, it can take a minute or two for the search term to be indexed.
+"label:" cannot be found that is why we use "mylabel" Be patient, it can take a minute or two for the search term to be indexed.
 
 # Legal issues
 
