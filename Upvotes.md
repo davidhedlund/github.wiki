@@ -1,4 +1,4 @@
-[My labels])https://github.com/search?utf8=%E2%9C%93&q=commenter%3Adavidhedlund+mylabel+in%3Acomments&type=Issues&ref=searchresults)
+[My labels](https://github.com/search?utf8=%E2%9C%93&q=commenter%3Adavidhedlund+mylabel+in%3Acomments&type=Issues&ref=searchresults)
 
 Meanwhile [View list of issues I'm subscribed to, on the website](https://github.com/isaacs/github/issues/283) have not been implemented I'll instead be label the issues on my own. It is not possible to delete issues, It neither possible to delete referenced issues in them, they are permanent, so that was not an option.
 
