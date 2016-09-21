@@ -5,15 +5,14 @@ Meanwhile [View list of issues I'm subscribed to, on the website](https://github
 * Add a smart search term to an issue, example: **mylabel:upvote** and **mylabel:license**
 * [Search](https://github.com/search) this (replace yourname): **commenter:_yourname_ mylabel in:comments**
 
-Standard labels for repository owner.
-* bug
-* duplicate
-* enhancement
-* help wanted
-* invalid
-* question
-* wontfix
-
+Standard labels for repository owner ("mylabel:" added).
+* mylabel:bug
+* mylabel:duplicate
+* mylabel:enhancement
+* mylabel:help wanted
+* mylabel:invalid
+* mylabel:question
+* mylabel:wontfix
 
 **Disclaimer:** Comments are not re-indexed to the search engine or resent to subscribers. You must add a new comment and delete the old one to keep them updated.
 
