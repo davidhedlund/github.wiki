@@ -9,17 +9,6 @@ Meanwhile [View list of issues I'm subscribed to, on the website](https://github
 
 "label:" cannot be found that is why we use "mylabel" Be patient, it can take several minutes for the search term to be indexed.
 
-# Legal issues
-
-Self-assigned
-
-* https://github.com/cryptocat/cryptocat/issues/197
-
-Issues described to RMS
-
-* https://github.com/Quicksaver/Puzzle-Toolbars/issues/89
-* https://github.com/JasonBarnabe/stylish/issues/280
-
 # Other
 
 * https://github.com/AChep/AcDisplay/issues/141
