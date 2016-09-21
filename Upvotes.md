@@ -21,7 +21,6 @@ Issues described to RMS
 * https://github.com/EFForg/https-everywhere/issues/4881
 * https://github.com/Free-Software-for-Android/Standalone-Calendar/issues/13
 * https://github.com/Free-Software-for-Android/Standalone-Calendar/issues/14
-* https://github.com/gorhill/uBlock/issues/1126
 * https://github.com/gorhill/uBlock/issues/1357
 * https://github.com/gorhill/uBlock/issues/1365
 * https://github.com/gorhill/uBlock/issues/1379
