@@ -5,6 +5,16 @@ Meanwhile [View list of issues I'm subscribed to, on the website](https://github
 * Add a smart search term to an issue, example: **mylabel:upvote** and **mylabel:license**
 * [Search](https://github.com/search) this (replace yourname): **commenter:_yourname_ mylabel in:comments**
 
+Standard labels for Issue creators.
+* bug
+* duplicate
+* enhancement
+* help wanted
+* invalid
+* question
+* wontfix
+
+
 **Disclaimer:** Comments are not re-indexed to the search engine or resent to subscribers. You must add a new comment and delete the old one to keep them updated.
 
 "label:" cannot be found that is why we use "mylabel" Be patient, it can take several minutes for the search term to be indexed.
