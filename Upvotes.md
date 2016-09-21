@@ -14,13 +14,14 @@ Standard labels for repository owner ("mylabel:" added).
 * mylabel:question
 * mylabel:wontfix
 
+I recommend adding these values to [InFormEnter](https://addons.mozilla.org/en-US/firefox/addon/informenter/) for Firefox and GNU IceCat users to avoid typos.
+
 **Disclaimer:** Comments are not re-indexed to the search engine or resent to subscribers. You must add a new comment and delete the old one to keep them updated.
 
 "label:" cannot be found that is why we use "mylabel" Be patient, it can take several minutes for the search term to be indexed.
 
 # Other
 
-* https://github.com/AChep/AcDisplay/issues/142
 * https://github.com/chatziko/location-guard/issues/19
 * https://github.com/chatziko/location-guard/issues/20
 * https://github.com/ChrisAntaki/disable-webrtc-firefox/issues/9
