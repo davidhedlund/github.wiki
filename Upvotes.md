@@ -10,7 +10,7 @@ Issues described to RMS
 * https://github.com/JasonBarnabe/stylish/issues/280
 
 # Free software philosophy
-* https://github.com/gorhill/uBlock/issues/1474
+* https://github.com/gorhill/uBlock/issues/1474 - Issues described to RMS
 
 # Other
 
