@@ -1,3 +1,5 @@
+Meanwhile [View list of issues I'm subscribed to, on the website](https://github.com/isaacs/github/issues/283) have not been implemented I'll be label the issues on my own. It is not possible to delete issues, It neither possible to delete referenced issues in them, they are permanent, so that was not an option.
+
 * Add a smart search term to an issue, example: **mylabel:upvote** and **mylabel:license**
 * [Search](https://github.com/search) this (replace yourname): **commenter:_yourname_ "mylabel" in:comments**
 
@@ -95,6 +97,3 @@ Issues described to RMS
 * https://github.com/search?utf8=%E2%9C%93&q=author%3Aflyingzebras+is%3Aissue+label%3Adeclined&type=Issues&ref=searchresults
 * https://github.com/uBlockOrigin/
 * https://github.com/uBlockOrigin/uAssets/tree/master/filters
-
-# Background
-Meanwhile [View list of issues I'm subscribed to, on the website](https://github.com/isaacs/github/issues/283) have not been implemented I'll be label the issues on my own. It is not possible to delete issues, It neither possible to delete referenced issues in them, they are permanent, so that was not an option.
