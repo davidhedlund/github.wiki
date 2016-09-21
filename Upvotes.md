@@ -79,10 +79,10 @@ Standard labels for repository owner.
 * https://github.com/uBlockOrigin/uAssets/issues/82
 * https://github.com/umanx/DashNotifier/issues/9
 * https://github.com/vanowm/MasterPasswordPlus/issues/93
-* https://github.com/vitas/beaconloc/issues/
 
 # Bookmarks
 
+* https://github.com/vitas/beaconloc/issues/
 * https://github.com/abby-sergz/abpcrawler/compare/master...flyingzebras:patch-1
 * https://github.com/abby-sergz/abpcrawler/compare/master...flyingzebras:patch-2
 * https://github.com/abby-sergz/abpcrawler/compare/master...flyingzebras:patch-3
