@@ -1,4 +1,4 @@
-Meanwhile [View list of issues I'm subscribed to, on the website](https://github.com/isaacs/github/issues/283) have not been implemented I'll be label the issues on my own. It is not possible to delete issues, It neither possible to delete referenced issues in them, they are permanent, so that was not an option.
+Meanwhile [View list of issues I'm subscribed to, on the website](https://github.com/isaacs/github/issues/283) have not been implemented I'll instead be label the issues on my own. It is not possible to delete issues, It neither possible to delete referenced issues in them, they are permanent, so that was not an option.
 
 * Add a smart search term to an issue, example: **mylabel:upvote** and **mylabel:license**
 * [Search](https://github.com/search) this (replace yourname): **commenter:_yourname_ "mylabel" in:comments**
