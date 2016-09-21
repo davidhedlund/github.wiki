@@ -2,12 +2,12 @@
 
 Self-assigned
 
-https://github.com/cryptocat/cryptocat/issues/197
+* https://github.com/cryptocat/cryptocat/issues/197
 
 Issues described to RMS
 
-https://github.com/Quicksaver/Puzzle-Toolbars/issues/89
-https://github.com/JasonBarnabe/stylish/issues/280
+* https://github.com/Quicksaver/Puzzle-Toolbars/issues/89
+* https://github.com/JasonBarnabe/stylish/issues/280
 
 # Other
 
