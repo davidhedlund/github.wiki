@@ -3,7 +3,7 @@ Meanwhile [View list of issues I'm subscribed to, on the website](https://github
 * Add a smart search term to an issue, example: **mylabel:upvote** and **mylabel:license**
 * [Search](https://github.com/search) this (replace yourname): **commenter:_yourname_ mylabel in:comments**
 
-"label:" cannot be found that is why we use "mylabel" Be patient, it can take a minute or two for the search term to be indexed.
+"label:" cannot be found that is why we use "mylabel" Be patient, it can take several minutes for the search term to be indexed.
 
 # Legal issues
 
