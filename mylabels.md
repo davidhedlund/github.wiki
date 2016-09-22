@@ -34,11 +34,13 @@ I recommend adding these values to [InFormEnter](https://addons.mozilla.org/en-U
 
 "label:" cannot be found that is why we use "mylabel" Be patient, it can take several minutes for the search term to be indexed.
 
-# Locked from labels
+# Bookmarks
+
+## Blocked from commenting
 * https://github.com/uBlockOrigin/uAssets/issues/151
 * https://github.com/gorhill/uBlock/issues/2017
 
-# Bookmarks
+## Other
 
 * https://github.com/vitas/beaconloc/issues/
 * https://github.com/abby-sergz/abpcrawler/compare/master...flyingzebras:patch-1
