@@ -17,6 +17,7 @@ Standard labels for repository owner ("mylabel:" added).
 
 More
 
+* [mylabel:important](https://github.com/search?utf8=%E2%9C%93&q=commenter%3Adavidhedlund+%22mylabel%3Aimportant%22+in%3Acomments&type=Issues&ref=searchresults)
 * [mylabel:license](https://github.com/search?utf8=%E2%9C%93&q=commenter%3Adavidhedlund+%22mylabel%3Alicense%22+in%3Acomments&type=Issues&ref=searchresults)
 
 I recommend adding these values to [InFormEnter](https://addons.mozilla.org/en-US/firefox/addon/informenter/) for Firefox and GNU IceCat users to avoid typos.
