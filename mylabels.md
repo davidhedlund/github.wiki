@@ -6,7 +6,6 @@ Meanwhile [View list of issues I'm subscribed to, on the website](https://github
 * [Search](https://github.com/search) this (replace yourname): **commenter:_yourname_ mylabel in:comments**
 
 Standard labels for repository owner ("mylabel:" added).
-
 * [mylabel:bug](https://github.com/search?utf8=%E2%9C%93&q=commenter%3Adavidhedlund+%22mylabel%3Abug%22+in%3Acomments&type=Issues&ref=searchresults)
 * [mylabel:duplicate](https://github.com/search?utf8=%E2%9C%93&q=commenter%3Adavidhedlund+%22mylabel%3Aduplicate%22+in%3Acomments&type=Issues&ref=searchresults)
 * [mylabel:enhancement](https://github.com/search?utf8=%E2%9C%93&q=commenter%3Adavidhedlund+%22mylabel%3Aenhancement%22+in%3Acomments&type=Issues&ref=searchresults)
@@ -15,15 +14,17 @@ Standard labels for repository owner ("mylabel:" added).
 * [mylabel:question](https://github.com/search?utf8=%E2%9C%93&q=commenter%3Adavidhedlund+%22mylabel%3Aquestion%22+in%3Acomments&type=Issues&ref=searchresults)
 * [mylabel:wontfix](https://github.com/search?utf8=%E2%9C%93&q=commenter%3Adavidhedlund+%22mylabel%3Awontfix%22+in%3Acomments&type=Issues&ref=searchresults)
 
-More
-
-* [mylabel:porting](https://github.com/search?utf8=%E2%9C%93&q=commenter%3Adavidhedlund+%22mylabel%3Aporting%22+in%3Acomments&type=Issues&ref=searchresults)
+Free software movement
 * [mylabel:non-free software](https://github.com/search?utf8=%E2%9C%93&q=commenter%3Adavidhedlund+%22mylabel%3Anon-free software%22+in%3Acomments&type=Issues&ref=searchresults)
 * [mylabel:non-free software candidate](https://github.com/search?utf8=%E2%9C%93&q=commenter%3Adavidhedlund+%22mylabel%3Anon-free software candidate%22+in%3Acomments&type=Issues&ref=searchresults)
+* [mylabel:license](https://github.com/search?utf8=%E2%9C%93&q=commenter%3Adavidhedlund+%22mylabel%3Alicense%22+in%3Acomments&type=Issues&ref=searchresults)
+
+Other
+* [mylabel:porting](https://github.com/search?utf8=%E2%9C%93&q=commenter%3Adavidhedlund+%22mylabel%3Aporting%22+in%3Acomments&type=Issues&ref=searchresults)
 * [mylabel:quarantined](https://github.com/search?utf8=%E2%9C%93&q=commenter%3Adavidhedlund+%22mylabel%3Aquarantined%22+in%3Acomments&type=Issues&ref=searchresults)
 * [mylabel:declined](https://github.com/search?utf8=%E2%9C%93&q=commenter%3Adavidhedlund+%22mylabel%3Adeclined%22+in%3Acomments&type=Issues&ref=searchresults)
 * [mylabel:important](https://github.com/search?utf8=%E2%9C%93&q=commenter%3Adavidhedlund+%22mylabel%3Aimportant%22+in%3Acomments&type=Issues&ref=searchresults)
-* [mylabel:license](https://github.com/search?utf8=%E2%9C%93&q=commenter%3Adavidhedlund+%22mylabel%3Alicense%22+in%3Acomments&type=Issues&ref=searchresults)
+
 
 I recommend adding these values to [InFormEnter](https://addons.mozilla.org/en-US/firefox/addon/informenter/) for Firefox and GNU IceCat users to avoid typos.
 
