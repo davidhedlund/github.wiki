@@ -78,6 +78,9 @@ I recommend adding these values to [InFormEnter](https://addons.mozilla.org/en-U
 * https://github.com/umanx/DashNotifier/issues/9
 * https://github.com/vanowm/MasterPasswordPlus/issues/93
 
+Wait for labels:
+* https://github.com/gorhill/uBlock/issues/2016
+
 # Bookmarks
 
 * https://github.com/vitas/beaconloc/issues/
