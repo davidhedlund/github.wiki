@@ -26,6 +26,7 @@ Standard labels for repository owner ("mylabel:" added).
 * [mylabel:important](https://github.com/search?utf8=%E2%9C%93&q=commenter%3Adavidhedlund+%22mylabel%3Aimportant%22+in%3Acomments&type=Issues&ref=searchresults)
 * [mylabel:porting](https://github.com/search?utf8=%E2%9C%93&q=commenter%3Adavidhedlund+%22mylabel%3Aporting%22+in%3Acomments&type=Issues&ref=searchresults)
 * [mylabel:quarantined](https://github.com/search?utf8=%E2%9C%93&q=commenter%3Adavidhedlund+%22mylabel%3Aquarantined%22+in%3Acomments&type=Issues&ref=searchresults)
+* [mylabel:re-evaluate](https://github.com/search?utf8=%E2%9C%93&q=commenter%3Adavidhedlund+%22mylabel%3Are-evaluate%22+in%3Acomments&type=Issues&ref=searchresults)
 
 # Others labels
 
