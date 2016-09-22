@@ -7,13 +7,15 @@ Meanwhile [View list of issues I'm subscribed to, on the website](https://github
 
 Standard labels for repository owner ("mylabel:" added).
 
-* mylabel:bug
-* mylabel:duplicate
+* [mylabel:DDD](https://github.com/search?utf8=%E2%9C%93&q=commenter%3Adavidhedlund+%22mylabel%3ADDD%22+in%3Acomments&type=Issues&ref=searchresults)
+
+* [mylabel:bug](https://github.com/search?utf8=%E2%9C%93&q=commenter%3Adavidhedlund+%22mylabel%3Abug%22+in%3Acomments&type=Issues&ref=searchresults)
+* [mylabel:duplicate](https://github.com/search?utf8=%E2%9C%93&q=commenter%3Adavidhedlund+%22mylabel%3Aduplicate%22+in%3Acomments&type=Issues&ref=searchresults)
 * [mylabel:enhancement](https://github.com/search?utf8=%E2%9C%93&q=commenter%3Adavidhedlund+%22mylabel%3Aenhancement%22+in%3Acomments&type=Issues&ref=searchresults)
-* mylabel:help wanted
-* mylabel:invalid
-* mylabel:question
-* mylabel:wontfix
+* [mylabel:help wanted](https://github.com/search?utf8=%E2%9C%93&q=commenter%3Adavidhedlund+%22mylabel%3Ahelp wanted%22+in%3Acomments&type=Issues&ref=searchresults)
+* [mylabel:invalid](https://github.com/search?utf8=%E2%9C%93&q=commenter%3Adavidhedlund+%22mylabel%3Ainvalid%22+in%3Acomments&type=Issues&ref=searchresults)
+* [mylabel:question](https://github.com/search?utf8=%E2%9C%93&q=commenter%3Adavidhedlund+%22mylabel%3Aquestion%22+in%3Acomments&type=Issues&ref=searchresults)
+* [mylabel:wontfix](https://github.com/search?utf8=%E2%9C%93&q=commenter%3Adavidhedlund+%22mylabel%3Awontfix%22+in%3Acomments&type=Issues&ref=searchresults)
 
 I recommend adding these values to [InFormEnter](https://addons.mozilla.org/en-US/firefox/addon/informenter/) for Firefox and GNU IceCat users to avoid typos.
 
