@@ -34,8 +34,6 @@ I recommend adding these values to [InFormEnter](https://addons.mozilla.org/en-U
 
 # Other
 
-* https://github.com/monsieurvideo/get-flash-videos/issues/201
-* https://github.com/monsieurvideo/get-flash-videos/issues/202
 * https://github.com/monsieurvideo/get-flash-videos/issues/204
 * https://github.com/nathan-osman/websocket-disabler/issues/1
 * https://github.com/palant/searchlinkfix/issues/22
