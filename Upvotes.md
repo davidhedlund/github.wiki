@@ -79,7 +79,7 @@ I recommend adding these values to [InFormEnter](https://addons.mozilla.org/en-U
 * https://github.com/vanowm/MasterPasswordPlus/issues/93
 
 Wait for labels:
-* https://github.com/gorhill/uBlock/issues/2016
+* https://github.com/uBlockOrigin/uAssets/issues/151
 
 # Bookmarks
 
