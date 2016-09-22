@@ -29,7 +29,6 @@ I recommend adding these values to [InFormEnter](https://addons.mozilla.org/en-U
 
 # Other
 
-* https://github.com/gorhill/uBlock/issues/1379
 * https://github.com/gorhill/uBlock/issues/1389
 * https://github.com/gorhill/uBlock/issues/1649
 * https://github.com/gorhill/uBlock/issues/1651
