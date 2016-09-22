@@ -1,8 +1,4 @@
-I recommend adding these values to [InFormEnter](https://addons.mozilla.org/en-US/firefox/addon/informenter/) for Firefox and GNU IceCat users to avoid typos.
-
-**Disclaimer:** Comments are not re-indexed to the search engine or resent to subscribers. You must add a new comment and delete the old one to keep them updated.
-
-"label:" cannot be found that is why we use "mylabel" Be patient, it can take several minutes for the search term to be indexed.
+See also [Bookmarks](https://github.com/davidhedlund/github/wiki/Bookmarks)
 
 # Labels
 
