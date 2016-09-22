@@ -38,9 +38,9 @@ Other
 
 ## Others labels
 
-uBlock Origin custom labels
-* https://github.com/search?utf8=%E2%9C%93&q=author%3Adavidhedlund+is%3Aissue+label%3Adeclined&type=Issues&ref=searchresults
-* https://github.com/search?utf8=%E2%9C%93&q=author%3Aflyingzebras+is%3Aissue+label%3Adeclined&type=Issues&ref=searchresults
+[uBlock Origin labels](https://github.com/gorhill/uBlock/labels)
+* [label:declined](https://github.com/search?utf8=%E2%9C%93&q=author%3Adavidhedlund+is%3Aissue+label%3Adeclined&type=Issues&ref=gorhill/uBlock/labels)
+* flyingzebras: [label:declined](https://github.com/search?utf8=%E2%9C%93&q=author%3Aflyingzebras+is%3Aissue+label%3Adeclined&type=Issues&ref=gorhill/uBlock/labels)
 
 # Bookmarks
 
