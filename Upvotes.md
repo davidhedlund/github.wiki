@@ -30,7 +30,6 @@ I recommend adding these values to [InFormEnter](https://addons.mozilla.org/en-U
 
 # Other
 
-* https://github.com/gorhill/uBlock/issues/1678
 * https://github.com/gorhill/uBlock/issues/1904
 * https://github.com/gorhill/uBlock/issues/2013
 * https://github.com/gorhill/uMatrix/issues/465
