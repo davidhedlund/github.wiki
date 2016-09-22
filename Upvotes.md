@@ -28,8 +28,6 @@ I recommend adding these values to [InFormEnter](https://addons.mozilla.org/en-U
 
 # Other
 
-* https://github.com/Free-Software-for-Android/Standalone-Calendar/issues/13
-* https://github.com/Free-Software-for-Android/Standalone-Calendar/issues/14
 * https://github.com/gorhill/uBlock/issues/1357
 * https://github.com/gorhill/uBlock/issues/1365
 * https://github.com/gorhill/uBlock/issues/1379
