@@ -5,6 +5,8 @@ Meanwhile [View list of issues I'm subscribed to, on the website](https://github
 
 # Label links
 
+## My labels
+
 [My labels](https://github.com/search?utf8=%E2%9C%93&q=commenter%3Adavidhedlund+mylabel+in%3Acomments&type=Issues&ref=searchresults)
 
 Standard labels for repository owner ("mylabel:" added).
@@ -22,11 +24,17 @@ Free software movement
 * [mylabel:license](https://github.com/search?utf8=%E2%9C%93&q=commenter%3Adavidhedlund+%22mylabel%3Alicense%22+in%3Acomments&type=Issues&ref=searchresults)
 
 Other
+
 * [mylabel:porting](https://github.com/search?utf8=%E2%9C%93&q=commenter%3Adavidhedlund+%22mylabel%3Aporting%22+in%3Acomments&type=Issues&ref=searchresults)
 * [mylabel:quarantined](https://github.com/search?utf8=%E2%9C%93&q=commenter%3Adavidhedlund+%22mylabel%3Aquarantined%22+in%3Acomments&type=Issues&ref=searchresults)
 * [mylabel:declined](https://github.com/search?utf8=%E2%9C%93&q=commenter%3Adavidhedlund+%22mylabel%3Adeclined%22+in%3Acomments&type=Issues&ref=searchresults)
 * [mylabel:important](https://github.com/search?utf8=%E2%9C%93&q=commenter%3Adavidhedlund+%22mylabel%3Aimportant%22+in%3Acomments&type=Issues&ref=searchresults)
 
+## Custom labels from other people
+
+uBlock Origin custom labels
+* https://github.com/search?utf8=%E2%9C%93&q=author%3Adavidhedlund+is%3Aissue+label%3Adeclined&type=Issues&ref=searchresults
+* https://github.com/search?utf8=%E2%9C%93&q=author%3Aflyingzebras+is%3Aissue+label%3Adeclined&type=Issues&ref=searchresults
 
 I recommend adding these values to [InFormEnter](https://addons.mozilla.org/en-US/firefox/addon/informenter/) for Firefox and GNU IceCat users to avoid typos.
 
@@ -57,7 +65,3 @@ I recommend adding these values to [InFormEnter](https://addons.mozilla.org/en-U
 * https://github.com/search?utf8=%E2%9C%93&q=author%3Aflyingzebras+is%3Aissue+is%3Aopen+&type=Issues&ref=searchresults
 * https://github.com/uBlockOrigin/
 * https://github.com/uBlockOrigin/uAssets/tree/master/filters
-
-uBlock Origin custom labels
-* https://github.com/search?utf8=%E2%9C%93&q=author%3Adavidhedlund+is%3Aissue+label%3Adeclined&type=Issues&ref=searchresults
-* https://github.com/search?utf8=%E2%9C%93&q=author%3Aflyingzebras+is%3Aissue+label%3Adeclined&type=Issues&ref=searchresults
