@@ -27,7 +27,6 @@ I recommend adding these values to [InFormEnter](https://addons.mozilla.org/en-U
 
 # Other
 
-* https://github.com/ChrisAntaki/disable-webrtc-firefox/issues/9
 * https://github.com/dillbyrne/random-agent-spoofer/issues/317
 * https://github.com/dillbyrne/random-agent-spoofer/issues/318
 * https://github.com/EFForg/https-everywhere/issues/4881
