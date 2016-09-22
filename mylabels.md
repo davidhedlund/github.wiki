@@ -32,14 +32,9 @@ I recommend adding these values to [InFormEnter](https://addons.mozilla.org/en-U
 
 "label:" cannot be found that is why we use "mylabel" Be patient, it can take several minutes for the search term to be indexed.
 
-# Other
-
-* https://github.com/SufficientlySecure/calendar-import-export/issues/48
-* https://github.com/umanx/DashNotifier/issues/9
-* https://github.com/vanowm/MasterPasswordPlus/issues/93
-
-Wait for labels:
+# Locked from labels
 * https://github.com/uBlockOrigin/uAssets/issues/151
+* https://github.com/gorhill/uBlock/issues/2017
 
 # Bookmarks
 
