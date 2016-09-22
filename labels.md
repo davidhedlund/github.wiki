@@ -36,7 +36,7 @@ Other
 * [mylabel:declined](https://github.com/search?utf8=%E2%9C%93&q=commenter%3Adavidhedlund+%22mylabel%3Adeclined%22+in%3Acomments&type=Issues&ref=searchresults)
 * [mylabel:important](https://github.com/search?utf8=%E2%9C%93&q=commenter%3Adavidhedlund+%22mylabel%3Aimportant%22+in%3Acomments&type=Issues&ref=searchresults)
 
-## Custom labels from other people
+## Others labels
 
 uBlock Origin custom labels
 * https://github.com/search?utf8=%E2%9C%93&q=author%3Adavidhedlund+is%3Aissue+label%3Adeclined&type=Issues&ref=searchresults
