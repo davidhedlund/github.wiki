@@ -37,8 +37,8 @@ I recommend adding these values to [InFormEnter](https://addons.mozilla.org/en-U
 # Bookmarks
 
 ## Blocked from commenting
-* https://github.com/uBlockOrigin/uAssets/issues/151
-* https://github.com/gorhill/uBlock/issues/2017
+* Important - https://github.com/uBlockOrigin/uAssets/issues/151
+* Important - https://github.com/gorhill/uBlock/issues/2017
 
 ## Other
 
