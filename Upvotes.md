@@ -74,7 +74,6 @@ I recommend adding these values to [InFormEnter](https://addons.mozilla.org/en-U
 * https://github.com/SilenceIM/Silence/issues/417
 * https://github.com/SilenceIM/Silence/issues/427
 * https://github.com/SufficientlySecure/calendar-import-export/issues/48
-* https://github.com/uBlockOrigin/uAssets/issues/82
 * https://github.com/umanx/DashNotifier/issues/9
 * https://github.com/vanowm/MasterPasswordPlus/issues/93
 
