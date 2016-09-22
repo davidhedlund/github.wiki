@@ -34,7 +34,6 @@ I recommend adding these values to [InFormEnter](https://addons.mozilla.org/en-U
 
 # Other
 
-* https://github.com/schomery/privacy-settings/issues/18
 * https://github.com/SilenceIM/Silence/issues/417
 * https://github.com/SilenceIM/Silence/issues/427
 * https://github.com/SufficientlySecure/calendar-import-export/issues/48
