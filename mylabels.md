@@ -3,6 +3,12 @@ Meanwhile [View list of issues I'm subscribed to, on the website](https://github
 * Add a smart search term to an issue, example: **mylabel:upvote** and **mylabel:license**
 * [Search](https://github.com/search) this (replace yourname): **commenter:_yourname_ mylabel in:comments**
 
+I recommend adding these values to [InFormEnter](https://addons.mozilla.org/en-US/firefox/addon/informenter/) for Firefox and GNU IceCat users to avoid typos.
+
+**Disclaimer:** Comments are not re-indexed to the search engine or resent to subscribers. You must add a new comment and delete the old one to keep them updated.
+
+"label:" cannot be found that is why we use "mylabel" Be patient, it can take several minutes for the search term to be indexed.
+
 # Label links
 
 ## My labels
@@ -35,12 +41,6 @@ Other
 uBlock Origin custom labels
 * https://github.com/search?utf8=%E2%9C%93&q=author%3Adavidhedlund+is%3Aissue+label%3Adeclined&type=Issues&ref=searchresults
 * https://github.com/search?utf8=%E2%9C%93&q=author%3Aflyingzebras+is%3Aissue+label%3Adeclined&type=Issues&ref=searchresults
-
-I recommend adding these values to [InFormEnter](https://addons.mozilla.org/en-US/firefox/addon/informenter/) for Firefox and GNU IceCat users to avoid typos.
-
-**Disclaimer:** Comments are not re-indexed to the search engine or resent to subscribers. You must add a new comment and delete the old one to keep them updated.
-
-"label:" cannot be found that is why we use "mylabel" Be patient, it can take several minutes for the search term to be indexed.
 
 # Bookmarks
 
