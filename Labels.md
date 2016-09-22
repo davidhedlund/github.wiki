@@ -1,11 +1,13 @@
 For locked issues that cannot be commented see [Bookmarks](https://github.com/davidhedlund/github/wiki/Bookmarks)
 
 # My labels
-
 [My labels](https://github.com/search?utf8=%E2%9C%93&q=commenter%3Adavidhedlund+mylabel+in%3Acomments&type=Issues&ref=searchresults)
 
-## Standard-derivated
+## Favorites
+* [mylabel:question](https://github.com/search?utf8=%E2%9C%93&q=commenter%3Adavidhedlund+%22mylabel%3Aquestion%22+in%3Acomments&type=Issues&ref=searchresults)
+* [mylabel:re-evaluate](https://github.com/search?utf8=%E2%9C%93&q=commenter%3Adavidhedlund+%22mylabel%3Are-evaluate%22+in%3Acomments&type=Issues&ref=searchresults)
 
+## Standard-derivated
 Standard labels for repository owner ("mylabel:" added).
 * [mylabel:bug](https://github.com/search?utf8=%E2%9C%93&q=commenter%3Adavidhedlund+%22mylabel%3Abug%22+in%3Acomments&type=Issues&ref=searchresults)
 * [mylabel:duplicate](https://github.com/search?utf8=%E2%9C%93&q=commenter%3Adavidhedlund+%22mylabel%3Aduplicate%22+in%3Acomments&type=Issues&ref=searchresults)
@@ -21,7 +23,6 @@ Standard labels for repository owner ("mylabel:" added).
 * [mylabel:non-free software candidate](https://github.com/search?utf8=%E2%9C%93&q=commenter%3Adavidhedlund+%22mylabel%3Anon-free software candidate%22+in%3Acomments&type=Issues&ref=searchresults)
 
 ## Other
-
 * [mylabel:declined](https://github.com/search?utf8=%E2%9C%93&q=commenter%3Adavidhedlund+%22mylabel%3Adeclined%22+in%3Acomments&type=Issues&ref=searchresults)
 * [mylabel:important](https://github.com/search?utf8=%E2%9C%93&q=commenter%3Adavidhedlund+%22mylabel%3Aimportant%22+in%3Acomments&type=Issues&ref=searchresults)
 * [mylabel:porting](https://github.com/search?utf8=%E2%9C%93&q=commenter%3Adavidhedlund+%22mylabel%3Aporting%22+in%3Acomments&type=Issues&ref=searchresults)
@@ -29,7 +30,6 @@ Standard labels for repository owner ("mylabel:" added).
 * [mylabel:re-evaluate](https://github.com/search?utf8=%E2%9C%93&q=commenter%3Adavidhedlund+%22mylabel%3Are-evaluate%22+in%3Acomments&type=Issues&ref=searchresults)
 
 # Others labels
-
 [uBlock Origin labels](https://github.com/gorhill/uBlock/labels)
 * [label:declined](https://github.com/search?utf8=%E2%9C%93&q=author%3Adavidhedlund+is%3Aissue+label%3Adeclined&type=Issues&ref=gorhill/uBlock/labels)
 * flyingzebras: [label:declined](https://github.com/search?utf8=%E2%9C%93&q=author%3Aflyingzebras+is%3Aissue+label%3Adeclined&type=Issues&ref=gorhill/uBlock/labels)
