@@ -27,7 +27,6 @@ I recommend adding these values to [InFormEnter](https://addons.mozilla.org/en-U
 
 # Other
 
-* https://github.com/dillbyrne/random-agent-spoofer/issues/317
 * https://github.com/dillbyrne/random-agent-spoofer/issues/318
 * https://github.com/EFForg/https-everywhere/issues/4881
 * https://github.com/Free-Software-for-Android/Standalone-Calendar/issues/13
