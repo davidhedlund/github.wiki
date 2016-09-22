@@ -1,4 +1,4 @@
-See also [Bookmarks](https://github.com/davidhedlund/github/wiki/Bookmarks)
+For locked issues that cannot be commented see [Bookmarks](https://github.com/davidhedlund/github/wiki/Bookmarks)
 
 # Labels
 
