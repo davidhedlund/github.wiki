@@ -34,7 +34,6 @@ I recommend adding these values to [InFormEnter](https://addons.mozilla.org/en-U
 
 # Other
 
-* https://github.com/meriac/openbeacon-ng/issues/11
 * https://github.com/moezbhatti/qksms/issues/137
 * https://github.com/monsieurvideo/get-flash-videos/issues/201
 * https://github.com/monsieurvideo/get-flash-videos/issues/202
