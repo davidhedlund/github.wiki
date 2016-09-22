@@ -4,7 +4,7 @@ For locked issues that cannot be commented see [Bookmarks](https://github.com/da
 
 [My labels](https://github.com/search?utf8=%E2%9C%93&q=commenter%3Adavidhedlund+mylabel+in%3Acomments&type=Issues&ref=searchresults)
 
-## Standard-derivated labels
+## Standard-derivated
 
 Standard labels for repository owner ("mylabel:" added).
 * [mylabel:bug](https://github.com/search?utf8=%E2%9C%93&q=commenter%3Adavidhedlund+%22mylabel%3Abug%22+in%3Acomments&type=Issues&ref=searchresults)
