@@ -1,8 +1,3 @@
-Meanwhile [View list of issues I'm subscribed to, on the website](https://github.com/isaacs/github/issues/283) have not been implemented I'll instead be label the issues on my own. It is not possible to delete issues, It neither possible to delete referenced issues in them, they are permanent, so that was not an option.
-
-* Add a smart search term to an issue, example: **mylabel:upvote** and **mylabel:license**
-* [Search](https://github.com/search) this (replace yourname): **commenter:_yourname_ mylabel in:comments**
-
 I recommend adding these values to [InFormEnter](https://addons.mozilla.org/en-US/firefox/addon/informenter/) for Firefox and GNU IceCat users to avoid typos.
 
 **Disclaimer:** Comments are not re-indexed to the search engine or resent to subscribers. You must add a new comment and delete the old one to keep them updated.
@@ -44,7 +39,8 @@ Other
 
 # Bookmarks
 
-## Blocked from commenting
+## Locked issues
+These issues have been locked to collaborators and can not be commented and thus search string text like mylabels cannot be inserted.
 * Important - https://github.com/uBlockOrigin/uAssets/issues/151
 * Important - https://github.com/gorhill/uBlock/issues/2017
 
