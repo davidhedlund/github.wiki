@@ -33,8 +33,6 @@ I recommend adding these values to [InFormEnter](https://addons.mozilla.org/en-U
 
 # Other
 
-* https://github.com/iridium-browser/iridium-browser/issues/92
-* https://github.com/iridium-browser/iridium-browser/issues/93
 * https://github.com/JasonBarnabe/yesscript/issues/12
 * https://github.com/klemens/ff-youtube-all-html5/issues/62
 * https://github.com/leibovic/copy-profile/issues/2
