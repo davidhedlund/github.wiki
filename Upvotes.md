@@ -30,8 +30,6 @@ I recommend adding these values to [InFormEnter](https://addons.mozilla.org/en-U
 
 # Other
 
-* https://github.com/hawk-lord/direct-currency-converter-2/issues/21
-* https://github.com/hawk-lord/direct-currency-converter-2/issues/22
 * https://github.com/httpdispatch/MissedNotificationsReminder/issues/13#issuecomment-241627954
 * https://github.com/iridium-browser/iridium-browser/issues/92
 * https://github.com/iridium-browser/iridium-browser/issues/93
