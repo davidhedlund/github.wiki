@@ -1,1 +1,1 @@
-* [[Upvotes]]
+Use right menubar.
