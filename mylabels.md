@@ -34,7 +34,6 @@ I recommend adding these values to [InFormEnter](https://addons.mozilla.org/en-U
 
 # Other
 
-* https://github.com/klemens/ff-youtube-all-html5/issues/62
 * https://github.com/leibovic/copy-profile/issues/2
 * https://github.com/lejenome/html5-video-everywhere/issues/41
 * https://github.com/lejenome/html5-video-everywhere/issues/62
