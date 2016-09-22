@@ -36,11 +36,6 @@ I recommend adding these values to [InFormEnter](https://addons.mozilla.org/en-U
 
 * https://github.com/palant/searchlinkfix/issues/22
 * https://github.com/qklabs/qksms/issues/509
-* https://github.com/reek/anti-adblock-killer/issues/1170
-* https://github.com/reek/anti-adblock-killer/issues/1517#issuecomment-223055826
-* https://github.com/reek/anti-adblock-killer/issues/1561
-* https://github.com/reek/anti-adblock-killer/issues/1940
-* https://github.com/reek/anti-adblock-killer/issues/887
 * https://github.com/rg3/youtube-dl/issues/2196
 * https://github.com/rg3/youtube-dl/issues/2405
 * https://github.com/romannurik/dashclock/issues/756
