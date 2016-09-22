@@ -34,8 +34,6 @@ I recommend adding these values to [InFormEnter](https://addons.mozilla.org/en-U
 
 # Other
 
-* https://github.com/rg3/youtube-dl/issues/2196
-* https://github.com/rg3/youtube-dl/issues/2405
 * https://github.com/romannurik/dashclock/issues/756
 * https://github.com/ryanbr/fanboy-adblock/issues/20
 * https://github.com/ryanbr/fanboy-adblock/issues/28
