@@ -34,9 +34,6 @@ I recommend adding these values to [InFormEnter](https://addons.mozilla.org/en-U
 
 # Other
 
-* https://github.com/lejenome/html5-video-everywhere/issues/41
-* https://github.com/lejenome/html5-video-everywhere/issues/62
-* https://github.com/lejenome/html5-video-everywhere/issues/73
 * https://github.com/meriac/openbeacon-ng/issues/11
 * https://github.com/moezbhatti/qksms/issues/137
 * https://github.com/monsieurvideo/get-flash-videos/issues/201
