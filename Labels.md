@@ -21,6 +21,7 @@ Standard labels for repository owner ("mylabel:" added).
 
 ## Free software
 * [mylabel:license](https://github.com/search?utf8=%E2%9C%93&q=commenter%3Adavidhedlund+%22mylabel%3Alicense%22+in%3Acomments&type=Issues&ref=searchresults)
+* [mylabel:copyright](https://github.com/search?utf8=%E2%9C%93&q=commenter%3Adavidhedlund+%22mylabel%3Acopyright%22+in%3Acomments&type=Issues&ref=searchresults)
 * [mylabel:non-free software](https://github.com/search?utf8=%E2%9C%93&q=commenter%3Adavidhedlund+%22mylabel%3Anon-free software%22+in%3Acomments&type=Issues&ref=searchresults)
 * [mylabel:non-free software candidate](https://github.com/search?utf8=%E2%9C%93&q=commenter%3Adavidhedlund+%22mylabel%3Anon-free software candidate%22+in%3Acomments&type=Issues&ref=searchresults)
 
