@@ -1,5 +1,7 @@
 For locked issues that cannot be commented see [Bookmarks](https://github.com/davidhedlund/github/wiki/Bookmarks)
 
+Currently it is not possible to list all pages you have Subscribed to. I use this page as a work around.
+
 # My labels
 [My labels](https://github.com/search?utf8=%E2%9C%93&q=commenter%3Adavidhedlund+mylabel+in%3Acomments&type=Issues&ref=searchresults)
 
