@@ -6,9 +6,6 @@ These issues have been locked to collaborators and can not be commented and thus
 # Other
 
 * https://github.com/vitas/beaconloc/issues/
-* https://github.com/abby-sergz/abpcrawler/compare/master...flyingzebras:patch-1
-* https://github.com/abby-sergz/abpcrawler/compare/master...flyingzebras:patch-2
-* https://github.com/abby-sergz/abpcrawler/compare/master...flyingzebras:patch-3
 * https://github.com/chrisdawson/MusicBrainz
 * https://github.com/davidhedlund/Siteboogz/issues
 * https://github.com/discogs/discogs_client
