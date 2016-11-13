@@ -3,6 +3,9 @@ These issues have been locked to collaborators and can not be commented and thus
 * Important - https://github.com/uBlockOrigin/uAssets/issues/151
 * Important - https://github.com/gorhill/uBlock/issues/2017
 
+# Missing on GitHub
+* http://www.webpagefx.com/tools/emoji-cheat-sheet/
+
 # Other
 
 * https://github.com/vitas/beaconloc/issues/
