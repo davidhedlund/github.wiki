@@ -30,7 +30,7 @@ Standard labels for repository owner ("mylabel:" added).
 * [mylabel:non-free software candidate](https://github.com/search?utf8=%E2%9C%93&q=commenter%3Adavidhedlund+%22mylabel%3Anon-free software candidate%22+in%3Acomments&type=Issues&ref=searchresults)
 
 ## Other
-* [mylabel:windowstesting](https://github.com/search?utf8=%E2%9C%93&q=commenter%3Adavidhedlund+%22mylabel%3Awindowstesting%22+in%3Acomments&type=Issues&ref=searchresults)
+* [mylabel:windows testing](https://github.com/search?utf8=%E2%9C%93&q=commenter%3Adavidhedlund+%22mylabel%3Awindows+testing%22+in%3Acomments&type=Issues&ref=searchresults)
 * [mylabel:AMO](https://github.com/search?utf8=%E2%9C%93&q=commenter%3Adavidhedlund+%22mylabel%3AAMO%22+in%3Acomments&type=Issues&ref=searchresults)
 * [mylabel:declined](https://github.com/search?utf8=%E2%9C%93&q=commenter%3Adavidhedlund+%22mylabel%3Adeclined%22+in%3Acomments&type=Issues&ref=searchresults)
 * [mylabel:important](https://github.com/search?utf8=%E2%9C%93&q=commenter%3Adavidhedlund+%22mylabel%3Aimportant%22+in%3Acomments&type=Issues&ref=searchresults)
