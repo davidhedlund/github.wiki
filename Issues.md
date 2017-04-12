@@ -1,0 +1,1 @@
+https://github.com/mozilla/addons-server/issues/5166
